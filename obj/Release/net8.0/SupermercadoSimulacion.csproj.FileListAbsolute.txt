@@ -1,0 +1,14 @@
+C:\Users\brian\Downloads\Tarea\SupermercadoSimulacion\bin\Release\net8.0\SupermercadoSimulacion.exe
+C:\Users\brian\Downloads\Tarea\SupermercadoSimulacion\bin\Release\net8.0\SupermercadoSimulacion.deps.json
+C:\Users\brian\Downloads\Tarea\SupermercadoSimulacion\bin\Release\net8.0\SupermercadoSimulacion.runtimeconfig.json
+C:\Users\brian\Downloads\Tarea\SupermercadoSimulacion\bin\Release\net8.0\SupermercadoSimulacion.dll
+C:\Users\brian\Downloads\Tarea\SupermercadoSimulacion\bin\Release\net8.0\SupermercadoSimulacion.pdb
+C:\Users\brian\Downloads\Tarea\SupermercadoSimulacion\obj\Release\net8.0\SupermercadoSimulacion.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\brian\Downloads\Tarea\SupermercadoSimulacion\obj\Release\net8.0\SupermercadoSimulacion.AssemblyInfoInputs.cache
+C:\Users\brian\Downloads\Tarea\SupermercadoSimulacion\obj\Release\net8.0\SupermercadoSimulacion.AssemblyInfo.cs
+C:\Users\brian\Downloads\Tarea\SupermercadoSimulacion\obj\Release\net8.0\SupermercadoSimulacion.csproj.CoreCompileInputs.cache
+C:\Users\brian\Downloads\Tarea\SupermercadoSimulacion\obj\Release\net8.0\SupermercadoSimulacion.dll
+C:\Users\brian\Downloads\Tarea\SupermercadoSimulacion\obj\Release\net8.0\refint\SupermercadoSimulacion.dll
+C:\Users\brian\Downloads\Tarea\SupermercadoSimulacion\obj\Release\net8.0\SupermercadoSimulacion.pdb
+C:\Users\brian\Downloads\Tarea\SupermercadoSimulacion\obj\Release\net8.0\SupermercadoSimulacion.genruntimeconfig.cache
+C:\Users\brian\Downloads\Tarea\SupermercadoSimulacion\obj\Release\net8.0\ref\SupermercadoSimulacion.dll

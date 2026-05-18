@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "SupermercadoSimulacion/1.0.0": {
+        "runtime": {
+          "SupermercadoSimulacion.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "SupermercadoSimulacion/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

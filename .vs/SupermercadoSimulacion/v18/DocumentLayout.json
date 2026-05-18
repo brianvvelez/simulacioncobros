@@ -1,0 +1,139 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\brian\\Downloads\\Tarea\\SupermercadoSimulacion\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B0C07B64-DFAA-9F68-1FA8-C68A74D0BBE3}|SupermercadoSimulacion.csproj|c:\\users\\brian\\downloads\\tarea\\supermercadosimulacion\\readme.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}",
+      "RelativeMoniker": "D:0:0:{B0C07B64-DFAA-9F68-1FA8-C68A74D0BBE3}|SupermercadoSimulacion.csproj|solutionrelative:readme.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B0C07B64-DFAA-9F68-1FA8-C68A74D0BBE3}|SupermercadoSimulacion.csproj|c:\\users\\brian\\downloads\\tarea\\supermercadosimulacion\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B0C07B64-DFAA-9F68-1FA8-C68A74D0BBE3}|SupermercadoSimulacion.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B0C07B64-DFAA-9F68-1FA8-C68A74D0BBE3}|SupermercadoSimulacion.csproj|c:\\users\\brian\\downloads\\tarea\\supermercadosimulacion\\servicios\\simuladorcobro.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B0C07B64-DFAA-9F68-1FA8-C68A74D0BBE3}|SupermercadoSimulacion.csproj|solutionrelative:servicios\\simuladorcobro.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B0C07B64-DFAA-9F68-1FA8-C68A74D0BBE3}|SupermercadoSimulacion.csproj|c:\\users\\brian\\downloads\\tarea\\supermercadosimulacion\\modelos\\cajera.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B0C07B64-DFAA-9F68-1FA8-C68A74D0BBE3}|SupermercadoSimulacion.csproj|solutionrelative:modelos\\cajera.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B0C07B64-DFAA-9F68-1FA8-C68A74D0BBE3}|SupermercadoSimulacion.csproj|c:\\users\\brian\\downloads\\tarea\\supermercadosimulacion\\modelos\\clienteproducto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B0C07B64-DFAA-9F68-1FA8-C68A74D0BBE3}|SupermercadoSimulacion.csproj|solutionrelative:modelos\\clienteproducto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B0C07B64-DFAA-9F68-1FA8-C68A74D0BBE3}|SupermercadoSimulacion.csproj|c:\\users\\brian\\downloads\\tarea\\supermercadosimulacion\\modelos\\producto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B0C07B64-DFAA-9F68-1FA8-C68A74D0BBE3}|SupermercadoSimulacion.csproj|solutionrelative:modelos\\producto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B0C07B64-DFAA-9F68-1FA8-C68A74D0BBE3}|SupermercadoSimulacion.csproj|c:\\users\\brian\\downloads\\tarea\\supermercadosimulacion\\servicios\\formatomoneda.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B0C07B64-DFAA-9F68-1FA8-C68A74D0BBE3}|SupermercadoSimulacion.csproj|solutionrelative:servicios\\formatomoneda.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "README.md",
+              "DocumentMoniker": "C:\\Users\\brian\\Downloads\\Tarea\\SupermercadoSimulacion\\README.md",
+              "RelativeDocumentMoniker": "README.md",
+              "ToolTip": "C:\\Users\\brian\\Downloads\\Tarea\\SupermercadoSimulacion\\README.md",
+              "RelativeToolTip": "README.md",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001818|",
+              "WhenOpened": "2026-05-18T00:13:22.878Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\brian\\Downloads\\Tarea\\SupermercadoSimulacion\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\brian\\Downloads\\Tarea\\SupermercadoSimulacion\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAAABUAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-17T23:53:29.678Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "SimuladorCobro.cs",
+              "DocumentMoniker": "C:\\Users\\brian\\Downloads\\Tarea\\SupermercadoSimulacion\\Servicios\\SimuladorCobro.cs",
+              "RelativeDocumentMoniker": "Servicios\\SimuladorCobro.cs",
+              "ToolTip": "C:\\Users\\brian\\Downloads\\Tarea\\SupermercadoSimulacion\\Servicios\\SimuladorCobro.cs",
+              "RelativeToolTip": "Servicios\\SimuladorCobro.cs",
+              "ViewState": "AgIAAFwAAAAAAAAAAAAgwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-17T23:22:07.521Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "FormatoMoneda.cs",
+              "DocumentMoniker": "C:\\Users\\brian\\Downloads\\Tarea\\SupermercadoSimulacion\\Servicios\\FormatoMoneda.cs",
+              "RelativeDocumentMoniker": "Servicios\\FormatoMoneda.cs",
+              "ToolTip": "C:\\Users\\brian\\Downloads\\Tarea\\SupermercadoSimulacion\\Servicios\\FormatoMoneda.cs",
+              "RelativeToolTip": "Servicios\\FormatoMoneda.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-17T23:22:01.237Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Producto.cs",
+              "DocumentMoniker": "C:\\Users\\brian\\Downloads\\Tarea\\SupermercadoSimulacion\\Modelos\\Producto.cs",
+              "RelativeDocumentMoniker": "Modelos\\Producto.cs",
+              "ToolTip": "C:\\Users\\brian\\Downloads\\Tarea\\SupermercadoSimulacion\\Modelos\\Producto.cs",
+              "RelativeToolTip": "Modelos\\Producto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACIAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-17T23:21:47.133Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ClienteProducto.cs",
+              "DocumentMoniker": "C:\\Users\\brian\\Downloads\\Tarea\\SupermercadoSimulacion\\Modelos\\ClienteProducto.cs",
+              "RelativeDocumentMoniker": "Modelos\\ClienteProducto.cs",
+              "ToolTip": "C:\\Users\\brian\\Downloads\\Tarea\\SupermercadoSimulacion\\Modelos\\ClienteProducto.cs",
+              "RelativeToolTip": "Modelos\\ClienteProducto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-17T23:21:27.218Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Cajera.cs",
+              "DocumentMoniker": "C:\\Users\\brian\\Downloads\\Tarea\\SupermercadoSimulacion\\Modelos\\Cajera.cs",
+              "RelativeDocumentMoniker": "Modelos\\Cajera.cs",
+              "ToolTip": "C:\\Users\\brian\\Downloads\\Tarea\\SupermercadoSimulacion\\Modelos\\Cajera.cs*",
+              "RelativeToolTip": "Modelos\\Cajera.cs*",
+              "ViewState": "AgIAABgAAAAAAAAAAAA1wD8AAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-17T23:20:53.44Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
